@@ -7,6 +7,7 @@ The purpose of this page is provide a detailed view of the expectations for the 
   * Content (WYSIWYG)
   * Tags
   * Feature image - This should include an image cropper tool, restricting the image size to 754x250 (required).
+  * Status (draft, published)
 * Post List
   * Sort
   * Filter by category
