@@ -11,10 +11,13 @@ The purpose of this page is provide a detailed view of the expectations for the 
 * Post List
   * Sort
   * Filter by category
+  * Only show posts with access to role
 
 # Q&A (WIP)
 * Question List
   * Filter by status (default to unanswered)
+  * Only show questions for roles with access
+* If question is good, social share button will push the question and answer to social networks.
 
 # Guides (WIP)
 
